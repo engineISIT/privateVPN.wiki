@@ -593,8 +593,7 @@ http://blog.csdn.net/yetyongjin/article/details/7412378
 http://www.linuxidc.com/Linux/2014-11/109588.htm 
 
 http://www.linuxidc.com/Linux/2013-06/86118p2.htm 
-
-本文出自 “守望海豚” 博客，请务必保留此出处http://swht1278.blog.51cto.com/7138082/1626004
+http://swht1278.blog.51cto.com/7138082/1626004
 
 
 
